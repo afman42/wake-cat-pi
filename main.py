@@ -110,7 +110,7 @@ for i in range(3): line(*L[i], *L[(i + 1) % 3], DK, 16)
 poly(L, ORANGE)
 poly([(742, 370), (760, 312), (796, 352)], PINK)
 # closed happy left eye (arched)
-arcat(788, 452, 26, 17, 200, 340, DK, 9)
+arcat(788, 452, 29, 20, 200, 340, DK, 13)
 # pink nose + content smile
 ellipse(838, 512, 20, 15, DK); ellipse(838, 512, 15, 10, PINK)
 arcat(838, 534, 26, 16, 20, 160, DK, 6)
@@ -159,15 +159,17 @@ oe(350, 698, 13, 13, RED, 4)
 for bx in (132, 298):
     oc(bx, 468, 42, YEL)
     arcat(bx, 468, 26, 26, 200, 250, WHITE, 5)
-arcat(132, 468, 64, 64, 150, 230, DK, 7); arcat(132, 468, 78, 78, 165, 215, DK, 5)
-arcat(298, 468, 64, 64, -50, 30, DK, 7); arcat(298, 468, 78, 78, -35, 15, DK, 5)
+arcat(132, 468, 66, 66, 140, 240, DK, 11); arcat(132, 468, 83, 83, 155, 225, DK, 8)
+arcat(132, 468, 97, 97, 163, 217, DK, 6)
+arcat(298, 468, 66, 66, -60, 40, DK, 11); arcat(298, 468, 83, 83, -45, 25, DK, 8)
+arcat(298, 468, 97, 97, -37, 17, DK, 6)
 # blurred hammer between bells
 circle(215, 426, 22, DK); circle(215, 426, 17, (120, 112, 140)); circle(208, 419, 5, WHITE)
 arcat(215, 426, 34, 24, 190, 350, DK, 4)
 # red round body
 oc(CX, CY, 125, RED)
 # snooze button on top between bells
-oc(215, 490, 34, YEL, 6)
+oc(215, 491, 36, YEL, 6)
 # clock face with tick marks only
 oc(CX, CY, 92, WHITE)
 for i in range(12):
@@ -183,9 +185,9 @@ for ex, px in ((182, 195), (248, 235)):
     circle(px, 596, 10, DK); circle(px - 3, 592, 3, WHITE)
 line(150, 552, 194, 568, DK, 9); line(280, 552, 236, 568, DK, 9)
 # huge shouting mouth
-ellipse(CX, 666, 50, 38, DK); ellipse(CX, 666, 44, 32, (92, 24, 40))
-rrect(CX - 20, 640, CX + 20, 653, 4, WHITE)
-ellipse(CX, 686, 25, 13, PINK)
+ellipse(CX, 672, 58, 43, DK); ellipse(CX, 672, 51, 36, (92, 24, 40))
+rrect(CX - 24, 640, CX + 24, 655, 4, WHITE)
+ellipse(CX, 694, 30, 14, PINK)
 # vein bulge on body
 for (xa, ya, xb, yb) in ((300, 560, 314, 574), (314, 574, 300, 588), (314, 574, 326, 558)):
     line(xa, ya, xb, yb, RED_D, 5)
@@ -195,13 +197,13 @@ for (dx, dy, r) in ((64, 520, 9), (48, 592, 11), (356, 556, 9)):
     circle(dx - r // 3, dy - r // 3, 3, WHITE)
 # ---- end chunk 4 ----
 # ---- the gag: long lazy paw pinning the snooze button ----
-for (xa, ya, xb, yb) in ((470, 600, 392, 566), (392, 566, 318, 522), (318, 522, 272, 488)):
-    line(xa, ya, xb, yb, DK, 48)
-for (xa, ya, xb, yb) in ((470, 600, 392, 566), (392, 566, 318, 522), (318, 522, 272, 488)):
-    line(xa, ya, xb, yb, ORANGE, 34)
-oe(246, 468, 46, 36, ORANGE)
-ellipse(246, 479, 21, 14, PINK)
-for (tx, ty) in ((224, 450), (246, 440), (268, 450)): circle(tx, ty, 8, PINK)
+for (xa, ya, xb, yb) in ((470, 600, 392, 566), (392, 566, 318, 522), (318, 522, 274, 486)):
+    line(xa, ya, xb, yb, DK, 58)
+for (xa, ya, xb, yb) in ((470, 600, 392, 566), (392, 566, 318, 522), (318, 522, 274, 486)):
+    line(xa, ya, xb, yb, ORANGE, 42)
+oe(244, 464, 52, 40, ORANGE)
+ellipse(244, 476, 25, 16, PINK)
+for (tx, ty) in ((218, 444), (244, 433), (270, 444)): circle(tx, ty, 9, PINK)
 # ---- failed props on the floor ----
 # deflated air horn
 ellipse(96, 962, 74, 9, TEAL_D)
